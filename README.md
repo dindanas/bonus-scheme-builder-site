@@ -1,5 +1,9 @@
 # Bonus Scheme Builder
 
-Published website: https://dindanas.github.io/bonus-scheme-builder-site/
+[Try the live demo](https://dindanas.github.io/bonus-scheme-builder-site/)
 
-This repository contains compiled public website files only. The editable working source is maintained in a separate private repository. No employee records are included.
+Build a bonus scheme and see what it could cost before committing to it. Set the payout rules, compare performance scenarios, and export a working Excel model with employee-level payouts.
+
+Start with the example to see how company performance changes the total cost and what employees receive, or build a scheme from scratch.
+
+This repository contains the published demo files only. The editable source is private. No real employee records are included.
